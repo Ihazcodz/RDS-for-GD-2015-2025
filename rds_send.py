@@ -3,7 +3,7 @@ import serial
 import time
 from typing import List
 
-PORT = "/dev/serial/by-id/usb-1a86_USB2.0-Ser_-if00-port0"
+PORT = "/dev/ttyUSB0"
 BAUD = 9600
 
 PI_HEX = "0000"
